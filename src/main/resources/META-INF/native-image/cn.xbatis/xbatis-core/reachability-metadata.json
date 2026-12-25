@@ -1,4 +1,9 @@
 {
+  "resources": [
+    {
+      "glob": "xbatis.banner"
+    }
+  ],
   "reflection": [
     {
       "type": "cn.xbatis.core.db.reflect.Default",
