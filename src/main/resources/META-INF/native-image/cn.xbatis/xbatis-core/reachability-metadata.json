@@ -1,0 +1,186 @@
+{
+  "reflection": [
+    {
+      "type": "cn.xbatis.core.db.reflect.Default",
+      "fields": [
+        {
+          "name": "___defaultField"
+        }
+      ]
+    },
+    {
+      "condition": {
+        "typeReached": "org.apache.ibatis.scripting.LanguageDriverRegistry"
+      },
+      "type": "cn.xbatis.core.mybatis.configuration.MybatisLanguageDriver",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "cn.xbatis.core.mybatis.mapper.context.PreparedParameterContext",
+      "methods": [
+        {
+          "name": "getXbatis",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "cn.xbatis.core.mybatis.provider.MybatisSQLProvider",
+      "methods": [
+        {
+          "name": "save",
+          "parameterTypes": [
+            "cn.xbatis.core.mybatis.mapper.context.BaseSQLCmdContext",
+            "db.sql.api.IDbType"
+          ]
+        },
+        {
+          "name": "update",
+          "parameterTypes": [
+            "cn.xbatis.core.mybatis.mapper.context.SQLCmdUpdateContext",
+            "db.sql.api.IDbType"
+          ]
+        },
+        {
+          "name": "delete",
+          "parameterTypes": [
+            "cn.xbatis.core.mybatis.mapper.context.SQLCmdDeleteContext",
+            "db.sql.api.IDbType"
+          ]
+        },
+        {
+          "name": "updateAndReturning",
+          "parameterTypes": [
+            "cn.xbatis.core.mybatis.mapper.context.SQLCmdUpdateContext",
+            "db.sql.api.IDbType"
+          ]
+        },
+        {
+          "name": "deleteAndReturning",
+          "parameterTypes": [
+            "cn.xbatis.core.mybatis.mapper.context.SQLCmdDeleteContext",
+            "db.sql.api.IDbType"
+          ]
+        },
+        {
+          "name": "countFromQuery",
+          "parameterTypes": [
+            "cn.xbatis.core.mybatis.mapper.context.SQLCmdQueryContext",
+            "db.sql.api.IDbType"
+          ]
+        },
+        {
+          "name": "cmdQuery",
+          "parameterTypes": [
+            "cn.xbatis.core.mybatis.mapper.context.SQLCmdQueryContext",
+            "db.sql.api.IDbType"
+          ]
+        },
+        {
+          "name": "getByIdCmdQuery",
+          "parameterTypes": [
+            "cn.xbatis.core.mybatis.mapper.context.SQLCmdQueryContext",
+            "db.sql.api.IDbType"
+          ]
+        },
+        {
+          "name": "getCmdQuery",
+          "parameterTypes": [
+            "cn.xbatis.core.mybatis.mapper.context.SQLCmdQueryContext",
+            "db.sql.api.IDbType"
+          ]
+        },
+        {
+          "name": "cmdCount",
+          "parameterTypes": [
+            "cn.xbatis.core.mybatis.mapper.context.SQLCmdCountQueryContext",
+            "db.sql.api.IDbType"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cn.xbatis.core.mybatis.provider.PreparedSQLProvider",
+      "methods": [
+        {
+          "name": "sql",
+          "parameterTypes": [
+            "cn.xbatis.core.mybatis.mapper.context.PreparedContext"
+          ]
+        },
+        {
+          "name": "cmdSql",
+          "parameterTypes": [
+            "cn.xbatis.core.mybatis.mapper.context.PreparedContext"
+          ]
+        }
+      ]
+    },
+    {
+      "condition": {
+        "typeReached": "cn.xbatis.core.mybatis.configuration.BasicMapperProxy"
+      },
+      "type": "cn.xbatis.core.mybatis.configuration.BasicMapperProxy",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.apache.ibatis.session.SqlSession",
+            "java.lang.Class",
+            "java.util.Map"
+          ]
+        }
+      ]
+    },
+    {
+      "condition": {
+        "typeReached": "cn.xbatis.core.mybatis.configuration.MybatisMapperProxy"
+      },
+      "type": "cn.xbatis.core.mybatis.configuration.MybatisMapperProxy",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.apache.ibatis.session.SqlSession",
+            "java.lang.Class",
+            "java.util.Map"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cn.xbatis.core.sql.executor.Query",
+      "allPublicMethods": true
+    },
+    {
+      "type": "cn.xbatis.core.sql.executor.Where",
+      "allPublicMethods": true
+    },
+    {
+      "condition": {
+        "typeReached": "db.sql.api.tookit.SerializedLambda"
+      },
+      "type": "java.lang.invoke.SerializedLambda",
+      "serializable": true
+    },
+    {
+      "condition": {
+        "typeReached": "db.sql.api.tookit.SerializedLambda"
+      },
+      "type": "db.sql.api.tookit.SerializedLambda",
+      "serializable": true
+    },
+    {
+      "type": {
+        "proxy": [
+          "cn.xbatis.core.mybatis.mapper.BasicMapper"
+        ]
+      }
+    }
+  ]
+}
