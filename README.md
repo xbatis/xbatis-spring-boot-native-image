@@ -9,11 +9,11 @@ AOT（提前编译）适配方案。
 <dependency>
     <groupId>cn.xbatis</groupId>
     <artifactId>xbatis-spring-boot-native-image</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
 </dependency>
 ```
 
-## 普通VO 需要配合 @XbatisNative 注解 (目前暂时没这个注解)
+## 普通VO 需要配合 @XbatisNative 注解
 
 ## 其他不需要
 
