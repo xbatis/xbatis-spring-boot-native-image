@@ -120,9 +120,6 @@
       ]
     },
     {
-      "condition": {
-        "typeReached": "org.apache.ibatis.logging.LogFactory"
-      },
       "type": "org.apache.ibatis.logging.slf4j.Slf4jImpl",
       "methods": [
         {
@@ -134,9 +131,6 @@
       ]
     },
     {
-      "condition": {
-        "typeReached": "org.apache.ibatis.logging.LogFactory"
-      },
       "type": "org.apache.ibatis.logging.commons.JakartaCommonsLoggingImpl",
       "methods": [
         {
@@ -148,9 +142,6 @@
       ]
     },
     {
-      "condition": {
-        "typeReached": "org.apache.ibatis.logging.LogFactory"
-      },
       "type": "org.apache.ibatis.logging.log4j2.Log4j2Impl",
       "methods": [
         {
@@ -162,9 +153,6 @@
       ]
     },
     {
-      "condition": {
-        "typeReached": "org.apache.ibatis.logging.LogFactory"
-      },
       "type": "org.apache.ibatis.logging.jdk14.Jdk14LoggingImpl",
       "methods": [
         {
@@ -176,9 +164,6 @@
       ]
     },
     {
-      "condition": {
-        "typeReached": "org.apache.ibatis.logging.LogFactory"
-      },
       "type": "org.apache.ibatis.logging.stdout.StdOutImpl",
       "methods": [
         {
@@ -190,9 +175,6 @@
       ]
     },
     {
-      "condition": {
-        "typeReached": "org.apache.ibatis.logging.LogFactory"
-      },
       "type": "org.apache.ibatis.logging.nologging.NoLoggingImpl",
       "methods": [
         {
