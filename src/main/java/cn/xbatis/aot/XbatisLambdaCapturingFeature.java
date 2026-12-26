@@ -65,9 +65,13 @@ public class XbatisLambdaCapturingFeature implements Feature {
                         continue;
                     }
                     if (type.isAnnotationPresent(Table.class) || type.isAnnotationPresent(ResultEntity.class)
-                            || type.isAnnotationPresent(ConditionTarget.class) || type.isAnnotationPresent(OrderByTarget.class) || Model.class.isAssignableFrom(type) || type.isAnnotationPresent(XbatisNative.class)) {
+                            || type.isAnnotationPresent(ConditionTarget.class) || type.isAnnotationPresent(OrderByTarget.class) || Model.class.isAssignableFrom(type)) {
                         registerPOJOClasses(type);
-                    } else if (hasDeserializeLambdaMethod(type)) {
+                    }
+//                    else if (type.isAnnotationPresent(XbatisNative.class)) {
+//                        registerPOJOClasses(type);
+//                    }
+                    else if (hasDeserializeLambdaMethod(type)) {
                         RuntimeSerialization.registerLambdaCapturingClass(type);
                     }
                 } catch (LinkageError e) {
