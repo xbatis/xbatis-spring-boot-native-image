@@ -36,6 +36,7 @@
     <properties>
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
+        <maven.compiler.release>17</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <graalvm.sdk.version>25.0.1</graalvm.sdk.version>
     </properties>
@@ -56,6 +57,12 @@
         <dependency>
             <groupId>cn.xbatis</groupId>
             <artifactId>xbatis-spring-boot-starter</artifactId>
+            <optional>true</optional>
+        </dependency>
+
+        <dependency>
+            <groupId>cn.xbatis</groupId>
+            <artifactId>xbatis-ddl-auto</artifactId>
             <optional>true</optional>
         </dependency>
 

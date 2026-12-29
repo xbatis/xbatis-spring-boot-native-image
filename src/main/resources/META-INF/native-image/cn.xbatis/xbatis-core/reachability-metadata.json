@@ -6,6 +6,14 @@
   ],
   "reflection": [
     {
+      "type": "cn.xbatis.ddl.auto.ColumnDefinitionValue",
+      "fields": [
+        {
+          "name": "DEFAULT_COLUMN_DEFINITION"
+        }
+      ]
+    },
+    {
       "type": "cn.xbatis.core.db.reflect.Default",
       "fields": [
         {
@@ -186,6 +194,10 @@
           "cn.xbatis.core.mybatis.mapper.BasicMapper"
         ]
       }
+    },
+    {
+      "type": "com.zaxxer.hikari.HikariConfig",
+      "allPublicMethods": true
     }
   ]
 }
