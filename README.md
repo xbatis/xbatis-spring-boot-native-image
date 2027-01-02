@@ -9,7 +9,7 @@ AOT（提前编译）适配方案。
 <dependency>
     <groupId>cn.xbatis</groupId>
     <artifactId>xbatis-spring-boot-native-image</artifactId>
-    <version>1.0.1</version>
+    <version>1.0.2</version>
 </dependency>
 ```
 
